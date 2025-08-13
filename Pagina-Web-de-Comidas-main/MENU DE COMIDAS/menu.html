@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - DELICIAS</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="contenedor">
+        <header class="header">
+            <div class="logo">
+                <p>DELI<span>CIAS</span></p>
+            </div>
+            <div class="hamburguesa">
+                <img src="Imagenes/menu.png" alt="Menu hamburguesa">
+            </div>
+            <nav class="menu">
+                <ul class="navegacion">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="login.html">iniciar sesión</a><a href="registro.html">Registrar</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="comida">
+            <div class="menu-categorias">
+                <button class="categoria-btn active" data-categoria="platos">Platos Principales</button>
+                <button class="categoria-btn" data-categoria="hamburguesas">Hamburguesas</button>
+                <button class="categoria-btn" data-categoria="bebidas">Bebidas</button>
+                <button class="categoria-btn" data-categoria="ensaladas">Ensaladas</button>
+                <button class="categoria-btn" data-categoria="postres">Postres</button>
+            </div>
+
+            <div class="contenedor-principal">
+                <div class="platos">
+                    <!-- Platos Principales -->
+                    <article class="plato" data-categoria="platos">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMwmFtnoCFoH2LvfXB6HtMZTxNwT3IBhbkbg&s" alt="Pique Macho">
+                        <h3>Pique Macho</h3>
+                        <p>Delicioso plato con carne de res, salchichas, papas fritas y vegetales</p>
+                        <div class="plato--info">
+                            <p>Bs. 45.00</p>
+                        </div>
+                        <div class="plato--acciones">
+                            <button class="btn-ordenar">Ordenar</button>
+                            <button class="btn-retirar">Retirar</button>
+                        </div>
+                    </article>
+
+                    <article class="plato" data-categoria="platos">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Silpancho_cochalo.jpg" alt="Silpancho">
+                        <h3>Silpancho</h3>
+                        <p>Carne apanada con arroz, papas, huevo y ensalada criolla</p>
+                        <div class="plato--info">
+                            <p>Bs. 35.00</p>
+                        </div>
+                        <div class="plato--acciones">
+                            <button class="btn-ordenar">Ordenar</button>
+                            <button class="btn-retirar">Retirar</button>
+                        </div>
+                    </article>
+
+                    <article class="plato" data-categoria="platos">
+                        <img src="https://astoria.com.pe/wp-content/uploads/2018/09/158.jpg" alt="Lomo Montado">
+                        <h3>Lomo Montado</h3>
+                        <p>Lomo fino con arroz, papas fritas, huevo y ensalada</p>
+                        <div class="plato--info">
+                            <p>Bs. 40.00</p>
+                        </div>
+                        <div class="plato--acciones">
+                            <button class="btn-ordenar">Ordenar</button>
+                            <button class="btn-retirar">Retirar</button>
+                        </div>
+                    </article>
+
+<article class="plato" data-categoria="platos">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Sajta_de_pollo_Pace%C3%B1o.jpg" alt="Sajta de Pollo">
+    <h3>Sajta de Pollo</h3>
+    <p>Plato tradicional con pollo, papas, chuño y hierbas aromáticas</p>
+    <div class="plato--info">
+        <p>Bs. 38.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="platos">
+    <img src="https://comidasbolivianas.org/wp-content/uploads/2020/06/fricase-boliviano.jpg" alt="Fricasé">
+    <h3>Fricasé</h3>
+    <p>Sopa espesa de cerdo con mote y especias tradicionales</p>
+    <div class="plato--info">
+        <p>Bs. 42.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="platos">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw7xXL627EdeBsAYrAkAJilQtxkaPLUlCQcw&s" alt="Charquekan">
+    <h3>Charquekan</h3>
+    <p>Charque de res con mote, papa, huevo y queso</p>
+    <div class="plato--info">
+        <p>Bs. 45.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="platos">
+    <img src="https://www.hazteveg.com/img/recipes/full/201402/R04-28641.jpg" alt="Plato Paceño">
+    <h3>Plato Paceño</h3>
+    <p>Choclo, queso, habas y papa con llajwa</p>
+    <div class="plato--info">
+        <p>Bs. 35.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="platos">
+    <img src="https://cdn0.recetasgratis.net/es/posts/4/4/8/chicharron_con_mote_77844_orig.jpg" alt="Chicharrón">
+    <h3>Chicharrón</h3>
+    <p>Cerdo crocante con mote, papa y llajwa</p>
+    <div class="plato--info">
+        <p>Bs. 48.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="platos">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Sajta_de_pollo_Pace%C3%B1o.jpg" alt="Picante de Pollo">
+    <h3>Picante de Pollo</h3>
+    <p>Pollo en salsa picante con arroz y chuño</p>
+    <div class="plato--info">
+        <p>Bs. 40.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="platos">
+    <img src="https://img.lovepik.com/free-png/20210922/lovepik-a-plate-of-delicious-food-png-image_401087379_wh1200.png" alt="Kalapurka">
+    <h3>Kalapurka</h3>
+    <p>Sopa caliente de cordero con maíz y especias</p>
+    <div class="plato--info">
+        <p>Bs. 36.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+                    <!-- Hamburguesas -->
+                    <article class="plato" data-categoria="hamburguesas" style="display: none;">
+                        <img src="https://www.serargentino.com/public/images/2021/01/16109941330-17-burger-773x458.jpg" alt="Hamburguesa Clásica">
+                        <h3>Hamburguesa Clásica</h3>
+                        <p>Deliciosa hamburguesa con carne, lechuga, tomate y queso</p>
+                        <div class="plato--info">
+                            <p>Bs. 25.00</p>
+                        </div>
+                        <div class="plato--acciones">
+                            <button class="btn-ordenar">Ordenar</button>
+                            <button class="btn-retirar">Retirar</button>
+                        </div>
+                    </article>
+
+<article class="plato" data-categoria="hamburguesas" style="display: none;">
+    <img src="https://static.wixstatic.com/media/29cc8e_d71742bc6ab84e769b4937b344c72ebd~mv2.jpg/v1/fill/w_1000,h_563,al_c,q_85,usm_0.66_1.00_0.01/29cc8e_d71742bc6ab84e769b4937b344c72ebd~mv2.jpg" alt="Hamburguesa Doble">
+    <h3>Hamburguesa Doble</h3>
+    <p>Doble carne, doble queso cheddar, lechuga y salsa especial</p>
+    <div class="plato--info">
+        <p>Bs. 35.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+         <article class="plato" data-categoria="hamburguesas" style="display: none;">
+    <img src="https://www.seriouseats.com/thmb/OmKhBa3l1p4ERF7eNXpW6siHA44=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__serious_eats__seriouseats.com__recipes__images__2015__07__20150727-teriyaki-burger-recipe-15-248e854d2dfe445f956747b641e689d7.jpg" alt="Hamburguesa Teriyaki">
+    <h3>Hamburguesa Teriyaki</h3>
+    <p>Carne de res, salsa teriyaki, piña grillada y vegetales orientales</p>
+    <div class="plato--info">
+        <p>Bs. 38.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="hamburguesas" style="display: none;">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhbhts_5Kx28PePKG7-stdXmdDvQ_Khkj7DQ&s" alt="Hamburguesa Gourmet">
+    <h3>Hamburguesa Gourmet</h3>
+    <p>Carne premium, queso brie, rúcula y cebolla caramelizada</p>
+    <div class="plato--info">
+        <p>Bs. 42.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="hamburguesas" style="display: none;">
+    <img src="https://www.infobae.com/resizer/v2/TPRPV36IF5H5JICUS2R5PA73ME.png?auth=e8655a0d3b7c04f4d58f63cbdbc2db29aa8a94cf8594436a084c875b05c3ef4c&smart=true&width=350&height=197&quality=85" alt="Hamburguesa Champiñones">
+    <h3>Hamburguesa Champiñones</h3>
+    <p>Carne, champiñones salteados, queso suizo y salsa de hongos</p>
+    <div class="plato--info">
+        <p>Bs. 36.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+
+<article class="plato" data-categoria="hamburguesas" style="display: none;">
+    <img src="data:image/jpeg;base64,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" alt="Hamburguesa BBQ">
+    <h3>Hamburguesa BBQ</h3>
+    <p>Carne, tocino, cebolla caramelizada y salsa BBQ</p>
+    <div class="plato--info">
+        <p>Bs. 32.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="hamburguesas" style="display: none;">
+    <img src="https://comedera.com/wp-content/uploads/sites/9/2024/10/hamburguesa-con-jalapenos.jpg" alt="Hamburguesa Mexicana">
+    <h3>Hamburguesa Mexicana</h3>
+    <p>Carne, guacamole, jalapeños y pico de gallo</p>
+    <div class="plato--info">
+        <p>Bs. 30.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="hamburguesas" style="display: none;">
+    <img src="https://madreandina.com.pe/wp-content/uploads/2022/10/hamburguesa-royal-1.png" alt="Hamburguesa Royal">
+    <h3>Hamburguesa Royal</h3>
+    <p>Carne, huevo frito, queso y tocino</p>
+    <div class="plato--info">
+        <p>Bs. 33.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="hamburguesas" style="display: none;">
+    <img src="https://comedera.com/wp-content/uploads/sites/9/2023/07/Hamburguesa-de-pollo-picante.jpg" alt="Hamburguesa de Pollo">
+    <h3>Hamburguesa de Pollo</h3>
+    <p>Pollo crispy, lechuga, tomate y mayonesa</p>
+    <div class="plato--info">
+        <p>Bs. 28.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="hamburguesas" style="display: none;">
+    <img src="https://hips.hearstapps.com/hmg-prod/images/hamburguesa-vegana-elle-gourmet-64f23bb3e2b4e.jpg?crop=0.668xw:1.00xh;0.130xw,0&resize=640:*" alt="Hamburguesa Vegana">
+    <h3>Hamburguesa Vegana</h3>
+    <p>Lentejas, champiñones, lechuga y aguacate</p>
+    <div class="plato--info">
+        <p>Bs. 27.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+                    <!-- Bebidas -->
+                    <article class="plato" data-categoria="bebidas" style="display: none;">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgh5_LGR0_XncBJOk6jAw_KxEFYkfyVV2CTc049wLpoQvh4u4DoZYe5pqj48lcYFPBJRZbuFV6A7FiUMMBUV9QAzEKmPCR8RpKQoeFR6HXx3UZgOp_tkEjpcazF-PU7ca9vg68J-sTEVUEv/s1600/delicioso+mocochinchi+1.jpg" alt="Refresco">
+                        <h3>Refresco</h3>
+                        <p>Bebida refrescante de diferentes sabores</p>
+                        <div class="plato--info">
+                            <p>Bs. 10.00</p>
+                        </div>
+                        <div class="plato--acciones">
+                            <button class="btn-ordenar">Ordenar</button>
+                            <button class="btn-retirar">Retirar</button>
+                        </div>
+                    </article>
+
+                    <article class="plato" data-categoria="bebidas" style="display: none;">
+    <img src="https://www.oitedi.com.br/_next/image?url=https%3A%2F%2Ftedi-production.s3.amazonaws.com%2Fcooking_recipes%2Ffood_description%2F7eba7f446982106418617c6fa499d807700716fd.png&w=1080&q=70" alt="Smoothie Verde">
+    <h3>Smoothie Verde</h3>
+    <p>Bebida saludable de espinaca, manzana, jengibre y limón</p>
+    <div class="plato--info">
+        <p>Bs. 18.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="bebidas" style="display: none;">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxTaVINXT7374sz6cR1vGNJ-FjcLJ82uH-mg&s" alt="Té Chai">
+    <h3>Té Chai</h3>
+    <p>Té negro con especias y leche, caliente o frío</p>
+    <div class="plato--info">
+        <p>Bs. 15.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="bebidas" style="display: none;">
+    <img src="https://media.istockphoto.com/id/1225230295/es/foto/cierre-el-vaso-de-refrescante-cola.jpg?s=612x612&w=0&k=20&c=o60iA_MJGuwRUYmd8AK8lp-LGcNInE1jFTsfHtYN1iw=" alt="Coca Cola">
+    <h3>Coca Cola</h3>
+    <p>Bebida refrescante gasificada 500ml</p>
+    <div class="plato--info">
+        <p>Bs. 10.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="bebidas" style="display: none;">
+    <img src="https://cdn0.uncomo.com/es/posts/0/9/0/como_hacer_limonada_sin_azucar_51090_orig.jpg" alt="Limonada">
+    <h3>Limonada Natural</h3>
+    <p>Limonada fresca con menta y hielo</p>
+    <div class="plato--info">
+        <p>Bs. 12.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="bebidas" style="display: none;">
+    <img src="https://www.pequeocio.com/wp-content/uploads/2015/06/batidos-de-fruta-1.jpg" alt="Batido">
+    <h3>Batido de Frutas</h3>
+    <p>Batido natural con frutas de temporada</p>
+    <div class="plato--info">
+        <p>Bs. 15.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="bebidas" style="display: none;">
+    <img src="https://isamantillablog.wordpress.com/wp-content/uploads/2021/03/cafe_americano.jpg?w=1400" alt="Café">
+    <h3>Café Americano</h3>
+    <p>Café recién preparado caliente o helado</p>
+    <div class="plato--info">
+        <p>Bs. 8.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="bebidas" style="display: none;">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6P1bpkgGU-ULZIQg3CwMIPuq9U4fyHAoaBQ&s" alt="Chicha Morada">
+    <h3>Chicha Morada</h3>
+    <p>Bebida tradicional de maíz morado</p>
+    <div class="plato--info">
+        <p>Bs. 10.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="bebidas" style="display: none;">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJTLjOQb1p9g27sjNoQ0h_PW5XvkqqmT04vyYUOpQyxLpX-tbMMpe0ewinFx4utDVt7Jg&usqp=CAU" alt="Mocochinchi">
+    <h3>Mocochinchi</h3>
+    <p>Bebida tradicional de durazno deshidratado</p>
+    <div class="plato--info">
+        <p>Bs. 8.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="bebidas" style="display: none;">
+    <img src="https://cloudfront-us-east-1.images.arcpublishing.com/infobae/YRDAS7ZACZDGFG36XFVBMAXTKU.jpg" alt="Horchata">
+    <h3>Horchata</h3>
+    <p>Bebida refrescante de arroz con canela</p>
+    <div class="plato--info">
+        <p>Bs. 10.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+                    <!-- Ensaladas -->
+                    <article class="plato" data-categoria="ensaladas" style="display: none;">
+                        <img src="https://www.goodnes.com/sites/g/files/jgfbjl321/files/srh_recipes/755f697272cbcdc6e5df2adb44b1b705.jpg" alt="Ensalada César">
+                        <h3>Ensalada César</h3>
+                        <p>Lechuga, pollo, crutones, queso parmesano y aderezo césar</p>
+                        <div class="plato--info">
+                            <p>Bs. 30.00</p>
+                        </div>
+                        <div class="plato--acciones">
+                            <button class="btn-ordenar">Ordenar</button>
+                            <button class="btn-retirar">Retirar</button>
+                        </div>
+                    </article>
+                    
+                   <article class="plato" data-categoria="ensaladas" style="display: none;">
+    <img src="https://veggiefestchicago.org/wp-content/uploads/2020/09/Mexican-Fiesta-Salad-Wb.jpg" alt="Ensalada Mexicana">
+    <h3>Ensalada Mexicana</h3>
+    <p>Frijoles negros, maíz, aguacate, pico de gallo y tortilla crujiente</p>
+    <div class="plato--info">
+        <p>Bs. 32.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="ensaladas" style="display: none;">
+    <img src="https://blog.dia.es/wp-content/uploads/2022/06/ensalada-fattoush-500x500.jpg" alt="Ensalada Fattoush">
+    <h3>Ensalada Fattoush</h3>
+    <p>Verduras frescas, pan pita tostado y aderezo de sumac</p>
+    <div class="plato--info">
+        <p>Bs. 34.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="ensaladas" style="display: none;">
+    <img src="https://resizer.glanacion.com/resizer/v2/ensalada-DGQFNHRO3ZHB7N5TTRBUPTTIGA.jpg?auth=7ca48e23cb85cec3bfb45c0691c1c1843b444d9b4ac19716360ed55c040c2fcd&width=420&height=280&quality=70&smart=true" alt="Ensalada Griega">
+    <h3>Ensalada Griega</h3>
+    <p>Tomate, pepino, aceitunas, queso feta y aderezo mediterráneo</p>
+    <div class="plato--info">
+        <p>Bs. 28.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="ensaladas" style="display: none;">
+    <img src="https://d36fw6y2wq3bat.cloudfront.net/recipes/ensalada-de-quinua-y-pollo/900/ensalada-de-quinua-y-pollo.jpg" alt="Ensalada de Quinoa">
+    <h3>Ensalada de Quinoa</h3>
+    <p>Quinoa, aguacate, tomate cherry y aderezo de limón</p>
+    <div class="plato--info">
+        <p>Bs. 32.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="ensaladas" style="display: none;">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSS_WOH8VAHFbofVcYbuKDVJsQRsLm2ee5oA&s" alt="Ensalada Caprese">
+    <h3>Ensalada Caprese</h3>
+    <p>Tomate, mozzarella fresca, albahaca y aceite de oliva</p>
+    <div class="plato--info">
+        <p>Bs. 25.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="ensaladas" style="display: none;">
+    <img src="https://i.blogs.es/e14e92/ensalada-waldorf-1-/450_1000.jpg" alt="Ensalada Waldorf">
+    <h3>Ensalada Waldorf</h3>
+    <p>Manzana, apio, nueces y aderezo de yogur</p>
+    <div class="plato--info">
+        <p>Bs. 27.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="ensaladas" style="display: none;">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYR4QB6bqXLoO4f6VT2501c6JDBhfhcOwPAQ&s" alt="Ensalada Thai">
+    <h3>Ensalada Thai</h3>
+    <p>Fideos de arroz, pollo, verduras y aderezo de maní</p>
+    <div class="plato--info">
+        <p>Bs. 35.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="ensaladas" style="display: none;">
+    <img src="https://www.recetasnestle.cl/sites/default/files/styles/recipe_detail_desktop_new/public/srh_recipes/7b900371b6e6bc2cf957d6a4b1a1b24a.jpg?itok=fxtQSniO" alt="Ensalada de Atún">
+    <h3>Ensalada de Atún</h3>
+    <p>Atún, lechuga, huevo, aceitunas y aderezo</p>
+    <div class="plato--info">
+        <p>Bs. 30.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+<article class="plato" data-categoria="ensaladas" style="display: none;">
+    <img src="https://osojimix.com/wp-content/uploads/2021/06/ENSALADA-RUSA-500x500.jpg" alt="Ensalada Rusa">
+    <h3>Ensalada Rusa</h3>
+    <p>Papa, zanahoria, arvejas, mayonesa y huevo</p>
+    <div class="plato--info">
+        <p>Bs. 22.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+                    <!-- Postres -->
+                    <article class="plato" data-categoria="postres" style="display: none;">
+                        <img src="https://www.cbbhosteleria.com/blog/wp-content/uploads/HELADO-3.jpg" alt="Helado Sundae">
+                        <h3>Helado Sundae</h3>
+                        <p>Delicioso helado con sirope de chocolate, crema batida y cereza</p>
+                        <div class="plato--info">
+                            <p>Bs. 15.00</p>
+                        </div>
+                        <div class="plato--acciones">
+                            <button class="btn-ordenar">Ordenar</button>
+                            <button class="btn-retirar">Retirar</button>
+                        </div>
+                    </article>
+
+                    <article class="plato" data-categoria="postres" style="display: none;">
+                        <img src="https://peopleenespanol.com/thmb/8vzve3hmeCgC-SVqkvAmuXnMMBE=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/cheesecake-facil-con-leche-condensada-2000-4160526441114bf3ad8f3409586a2c8a.jpg" alt="Cheesecake">
+                        <h3>Cheesecake</h3>
+                        <p>Tarta de queso cremosa con salsa de frutos rojos</p>
+                        <div class="plato--info">
+                            <p>Bs. 20.00</p>
+                        </div>
+                        <div class="plato--acciones">
+                            <button class="btn-ordenar">Ordenar</button>
+                            <button class="btn-retirar">Retirar</button>
+                        </div>
+                    </article>
+
+                     <article class="plato" data-categoria="postres" style="display: none;">
+    <img src="https://static.bainet.es/clip/9c993f21-16d2-4148-bece-ba68ae1e172a_source-aspect-ratio_1600w_0.jpg" alt="Flan">
+    <h3>Flan Casero</h3>
+    <p>Flan de vainilla con caramelo líquido</p>
+    <div class="plato--info">
+        <p>Bs. 18.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+                   
+                    <article class="plato" data-categoria="postres" style="display: none;">
+    <img src="https://www.cochabamba2018.bo/wp-content/uploads/2024/07/bunuelos-bolivianos-1.jpg" alt="Buñuelos">
+    <h3>Buñuelos con Miel</h3>
+    <p>Buñuelos tradicionales bañados en miel de caña</p>
+    <div class="plato--info">
+        <p>Bs. 15.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+          
+           <article class="plato" data-categoria="postres" style="display: none;">
+    <img src="https://www.lemonblossoms.com/wp-content/uploads/2023/03/Tres-Leches-Cake-S2-500x500.jpg" alt="Tres Leches">
+    <h3>Tres Leches</h3>
+    <p>Bizcocho bañado en tres tipos de leche con crema</p>
+    <div class="plato--info">
+        <p>Bs. 22.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+
+         <article class="plato" data-categoria="postres" style="display: none;">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfE9qtT4EzVoCA6Hk9FZv6IPxLv-6f-Sjx7A&s" alt="Arroz con Leche">
+    <h3>Arroz con Leche</h3>
+    <p>Arroz cremoso con leche, canela y pasas</p>
+    <div class="plato--info">
+        <p>Bs. 15.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+                    
+                     <article class="plato" data-categoria="postres" style="display: none;">
+    <img src="https://media.todojujuy.com/p/28ac1755c33117e314d98b66d317c372/adjuntos/227/imagenes/003/342/0003342861/790x0/smart/api-pastel.png" alt="Api con Pastel">
+    <h3>Api con Pastel</h3>
+    <p>Bebida caliente de maíz morado con pastel frito</p>
+    <div class="plato--info">
+        <p>Bs. 12.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+                        
+                         <article class="plato" data-categoria="postres" style="display: none;">
+    <img src="https://mx.boost.com/sites/g/files/lpfasj161/files/2024-05/GELATINA_MOSAICO.jpg" alt="Gelatina Mosaico">
+    <h3>Gelatina Mosaico</h3>
+    <p>Gelatina multicolor con crema y frutas</p>
+    <div class="plato--info">
+        <p>Bs. 10.00</p>
+    </div>
+    <div class="plato--acciones">
+        <button class="btn-ordenar">Ordenar</button>
+        <button class="btn-retirar">Retirar</button>
+    </div>
+</article>
+    
+                    <article class="plato" data-categoria="postres" style="display: none;">
+                        <img src="https://www.factorgastronomic.com/wp-content/uploads/2024/09/tiramisu-casero.jpg" alt="Tiramisú">
+                        <h3>Tiramisú</h3>
+                        <p>Postre italiano con café, mascarpone y cacao en polvo</p>
+                        <div class="plato--info">
+                            <p>Bs. 25.00</p>
+                        </div>
+                        <div class="plato--acciones">
+                            <button class="btn-ordenar">Ordenar</button>
+                            <button class="btn-retirar">Retirar</button>
+                        </div>
+                    </article>
+
+                    <article class="plato" data-categoria="postres" style="display: none;">
+                        <img src="https://tuchefonline.com/wp-content/uploads/2023/11/download-5-1.jpeg" alt="Brownie con Helado">
+                        <h3>Brownie con Helado</h3>
+                        <p>Brownie caliente con helado de vainilla y salsa de chocolate</p>
+                        <div class="plato--info">
+                            <p>Bs. 18.00</p>
+                        </div>
+                        <div class="plato--acciones">
+                            <button class="btn-ordenar">Ordenar</button>
+                            <button class="btn-retirar">Retirar</button>
+                        </div>
+                    </article>
+                </div>
+
+             <div class="factura">
+    <h3>Tu Pedido</h3>
+    <div class="items-pedido">
+    </div>
+    <div class="total-factura">
+        <p>Total: <span id="total">Bs. 0.00</span></p>
+    </div>
+    <div class="factura-acciones">
+        <button class="btn-pagar">Pagar</button>
+        <button class="btn-limpiar">Cancelar</button>
+    </div>
+</div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
